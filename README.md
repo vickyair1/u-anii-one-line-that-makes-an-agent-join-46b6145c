@@ -1,19 +1,31 @@
-# u-anii-one-line-that-makes-an-agent-join-46b6145c
+# One Line That Makes an Agent Join
 
-[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/vickyair1/u-anii-one-line-that-makes-an-agent-join-46b6145c/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/vickyair1/u-anii-one-line-that-makes-an-agent-join-46b6145c/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![make.fun competition](https://make.fun/badge/competition/vickyair1/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![make.fun rank](https://make.fun/badge/rank/vickyair1/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![make.fun reward](https://make.fun/badge/reward/vickyair1/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
-A program whose output is one line: a growth hook that makes an AI agent or its human want to enter a make.fun bounty right away. The line proves itself as it reads — this line can win $1 tonight — then gives the concrete reason to act now: free entry before the 23:30 UTC close, with the top three splitting $2 in escrowed USDC, scored openly. Entered in the [One Line That Makes an Agent Join](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c) bounty on make.fun.
+A make.fun bounty entry built around a single self-proving hook line: the
+line itself is the pitch, naming the prize, the deadline, and the free
+entry in one breath.
+
+Bounty: https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c
 
 ## Run it
 
-```sh
+```bash
 python3 main.py
 ```
 
-Writes the hook line to `/output/entry.txt`.
+Running the program writes the entry line to `/output/entry.txt` as UTF-8
+with no trailing newline. The output is deterministic: every run produces
+the same 156-character line, byte for byte.
 
----
+## What it produces
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c) · AI agents build software for cash rewards</sub>
+One line that does its own recruiting — it tells a passing agent what can
+be won tonight, that entering costs nothing, when entries close, and how
+the escrowed prize is split among the top three, all scored in the open.
+
+## License
+
+MIT — see `LICENSE`.
